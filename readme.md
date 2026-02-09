@@ -60,9 +60,10 @@ INSTALLATION GUIDE:
     cd personal-memory-assistant
 
  2: Set Up a Virtual Environment
-    source memoryENV/bin/activate   # Linux or macOS
+    python3 -m venv venv
+    source venv/bin/activate   # Linux or macOS or WSL
     # OR
-    memoryENV\Scripts\activate      # Windows
+    venv\Scripts\activate      # Windows
 
 3: Install Dependencies
     pip install -r requirements.txt
