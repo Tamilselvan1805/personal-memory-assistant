@@ -9,7 +9,7 @@
   </h2>
   <p class="mt-4 text-gray-600 text-center">
     This tool helps you log daily memories, manage to-dos, save future project ideas, 
-    and recall any detail using <span class="font-semibold text-gold">Gemini AI</span>.
+    and recall any detail using <span class="font-semibold text-gold"> AI</span>.
   </p>
 
   <!-- Quick Actions -->
@@ -43,17 +43,17 @@
     </ul>
   </div>
 
-  <!-- AI Query -->
+  AI Query
   <div class="mt-10">
     <h3 class="text-xl font-semibold text-gray-800">Ask AI About Your Memories 🤖</h3>
     <form action="{{ url_for('ai_query') }}" method="POST" class="mt-4 flex flex-col sm:flex-row gap-4">
       <input type="text" name="question" 
-             placeholder="e.g. What did I discuss with Raj?" 
+             placeholder="e.g. What did I discuss with ...?" 
              class="flex-1 px-4 py-2 border border-brown rounded-lg focus:ring-2 focus:ring-brown focus:outline-none"
              required>
       <button type="submit" 
               class="px-6 py-2 bg-brown text-white rounded-lg hover:bg-amber-700 transition">
-        Ask Gemini
+        Ask AI
       </button>
     </form>
   </div>
